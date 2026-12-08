@@ -38,6 +38,7 @@
         "MACHINE": {
           "enum": [
             "DERECHO",
+            "GAEA",
             "HERA",
             "HERCULES",
             "JET",

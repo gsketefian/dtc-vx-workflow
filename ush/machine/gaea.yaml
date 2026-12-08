@@ -1,0 +1,14 @@
+platform:
+  WORKFLOW_MANAGER: rocoto
+  NCORES_PER_NODE: 192
+  SCHED: slurm
+  PARTITION_DEFAULT: batch
+  QUEUE_DEFAULT: normal
+  PARTITION_HPSS: dtn
+  QUEUE_HPSS: normal
+  SCHED_NATIVE_CMD: "--export=NONE"
+  SCHED_NATIVE_CMD_HPSS: "-n 1 --export=NONE"
+  MET_BASE: /usw
+  MET_INSTALL_DIR: '{{ platform.MET_BASE }}/met/12.0.2'
+  METPLUS_ROOT: '{{ platform.MET_BASE }}/met/METplus/METplus-6.0.0'
+  ROCOTO_PATH: /ncrc/proj/epic/rocoto/1.3.6/bin
